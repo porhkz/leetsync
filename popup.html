@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LeetSync Auto Push</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="hero">
+        <p class="eyebrow">LeetSync Auto Push</p>
+        <h1>GitHub Sync</h1>
+        <p class="subtle">Store a GitHub personal access token, choose a repository, and accepted LeetCode submissions will commit automatically.</p>
+      </header>
+
+      <section class="section">
+        <label for="token">GitHub Personal Access Token</label>
+        <input id="token" type="password" autocomplete="off" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx">
+        <button id="connect" type="button">Connect GitHub</button>
+        <p id="user" class="subtle"></p>
+      </section>
+
+      <section class="section">
+        <div class="row">
+          <label for="repo">Repository</label>
+          <button id="refresh" type="button" class="secondary">Refresh</button>
+        </div>
+        <select id="repo">
+          <option value="">Authenticate first</option>
+        </select>
+        <button id="saveRepo" type="button">Save Repository</button>
+      </section>
+
+      <section class="section">
+        <p class="status-label">Last Sync</p>
+        <p id="lastSync" class="subtle">No successful sync yet.</p>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+  </html>

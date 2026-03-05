@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f3ed;
+  --panel: linear-gradient(160deg, #ffffff 0%, #f4ede0 100%);
+  --text: #1f1a14;
+  --muted: #5d5346;
+  --line: #dfd3bf;
+  --accent: #b45309;
+  --accent-strong: #92400e;
+  --accent-soft: rgba(180, 83, 9, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 520px;
+  background:
+    radial-gradient(circle at top right, rgba(180, 83, 9, 0.14), transparent 48%),
+    radial-gradient(circle at bottom left, rgba(20, 83, 45, 0.12), transparent 40%),
+    var(--bg);
+  color: var(--text);
+  font: 14px/1.4 "Avenir Next", "Segoe UI", sans-serif;
+}
+
+.panel {
+  padding: 18px;
+}
+
+.hero,
+.section {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  padding: 14px;
+  box-shadow: 0 14px 30px rgba(31, 26, 20, 0.08);
+}
+
+.section {
+  margin-top: 12px;
+}
+
+.eyebrow,
+.status-label {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+h1 {
+  margin: 0;
+  font: 700 24px/1.1 Georgia, serif;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  border-radius: 12px;
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--text);
+}
+
+button {
+  border: 0;
+  padding: 10px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+button:hover {
+  background: var(--accent-strong);
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  width: auto;
+  margin: 0;
+  padding: 8px 10px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.subtle {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.status {
+  min-height: 20px;
+  margin: 12px 4px 0;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
